@@ -1,8 +1,15 @@
-// src/authConfig.js
 export const msalConfig = {
   auth: {
-    clientId: "YOUR_CLIENT_ID_HERE", // Replace with your actual Client ID
-    authority: "https://login.microsoftonline.com/common",
-    redirectUri: "http://localhost:5173",
+    clientId: "6792d0b5-d6cf-41f9-bcb4-bd9e285660b5",
+    authority: "https://login.microsoftonline.com/cbbf8c52-b5a2-4bfd-a2d4-474413654504",
+    redirectUri: "http://localhost:5174",
   },
+  cache: {
+    cacheLocation: "sessionStorage",
+    storeAuthStateInCookie: false
+  }
+};
+
+export const loginRequest = {
+  scopes: ["User.Read"],
 };
